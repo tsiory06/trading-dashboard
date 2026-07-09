@@ -1,0 +1,8 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Données locales (journal des trades scalp — propre à chaque machine)
+data/
+*.csv.tmp
